@@ -1,2 +1,2 @@
-sdypy-excitation==0.44.0
+sdypy-excitation>=0.44.0
 pytest
