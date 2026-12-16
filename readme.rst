@@ -8,6 +8,8 @@ maintained in ``sdypy-excitation``; this package makes the same code available u
 
 **Please report issues and open pull requests at** `sdypy-excitation`_.
 
+Developed at `Ladisk <https://www.ladisk.si>`_, the Laboratory for Dynamics of Machines and Structures, University of Ljubljana, Faculty of Mechanical Engineering. For vibration fatigue testing, fatigue-life prediction and other industrial collaboration, see `ladisk.si/vibration-fatigue <https://www.ladisk.si/vibration-fatigue>`_.
+
 Installing ``pyExSi`` also installs ``sdypy-excitation``. For new code, use it directly:
 
 .. code:: cmd
